@@ -456,7 +456,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const nextBtn = document.getElementById('scs-next-btn');
   
   if(carouselImg && prevBtn && nextBtn) {
-    const images = ['/img1 (1).jpeg', '/img2 (1).jpeg', '/img3 (1).png', '/img4 (1).png'];
+    const images = ['/img1 (1).jpeg', '/img2 (1).jpeg', '/img3 (1).png', '/img4 (1).png', '/img5 (1).jpeg', '/img6 (1).jpeg', '/img7 (1).jpeg'];
     let currentIndex = 0;
     const prevSlide = () => {
       currentIndex = (currentIndex === 0) ? images.length - 1 : currentIndex - 1;
