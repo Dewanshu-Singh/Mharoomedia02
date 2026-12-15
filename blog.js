@@ -271,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const blogDotsContainer = document.getElementById('blog-carousel-dots');
 
   if (blogCarouselImg && blogPrevBtn && blogNextBtn) {
-    const images = ['/img1.jpeg', '/img2.jpeg', '/img3.png', '/img4.png', '/img5.jpeg', '/img6.jpeg', '/img7.jpeg'];
+    const images = ['/img1 (1).jpeg', '/img2 (1).jpeg', '/img3 (1).png', '/img4 (1).png'];
     let currentIndex = 0;
 
     // Render dots
